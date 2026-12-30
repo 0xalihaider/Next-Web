@@ -1,0 +1,97 @@
+{
+  "generatedAt": "2026-12-08T13:41:54.087Z",
+  "viewports": [
+    {
+      "width": 320,
+      "theme": "dark",
+      "horizontalScroll": false,
+      "overflow": [
+        "span.wt-type-meta → 326px"
+      ],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/320-dark.png"
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/375-dark.png"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/390-dark.png"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/390-light.png"
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/768-dark.png"
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/1024-dark.png"
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/1280-dark.png"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/1440-dark.png"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/1440-light.png"
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "horizontalScroll": false,
+      "overflow": [],
+      "consoleErrors": [],
+      "axeViolations": [],
+      "screenshot": "reports/visual/1920-dark.png"
+    }
+  ]
+}

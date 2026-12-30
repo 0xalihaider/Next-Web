@@ -1,0 +1,71 @@
+/*
+ * Typography roles. Every role maps 1:1 to --wt-type-<role>-* tokens.
+ * Use the element defaults for prose and the .wt-type-<role> classes when the
+ * visual role differs from the semantic element (e.g. an h2 styled as display-lg).
+ */
+@layer base {
+  body {
+    font-family: var(--wt-font-family-sans);
+    font-size: var(--wt-type-body-size);
+    line-height: var(--wt-type-body-line-height);
+    font-weight: var(--wt-type-body-weight);
+    color: var(--wt-text-primary);
+    background: var(--wt-bg-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5, h6 { text-wrap: balance; color: var(--wt-text-primary); }
+  p, li, dd, figcaption { text-wrap: pretty; }
+  h1 { font: var(--wt-type-h1-weight) var(--wt-type-h1-size) / var(--wt-type-h1-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h1-tracking); }
+  h2 { font: var(--wt-type-h2-weight) var(--wt-type-h2-size) / var(--wt-type-h2-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h2-tracking); }
+  h3 { font: var(--wt-type-h3-weight) var(--wt-type-h3-size) / var(--wt-type-h3-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h3-tracking); }
+  h4 { font: var(--wt-type-h4-weight) var(--wt-type-h4-size) / var(--wt-type-h4-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h4-tracking); }
+  h5 { font: var(--wt-type-h5-weight) var(--wt-type-h5-size) / var(--wt-type-h5-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h5-tracking); }
+  h6 { font: var(--wt-type-h6-weight) var(--wt-type-h6-size) / var(--wt-type-h6-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h6-tracking); }
+  code, kbd, samp, pre { font-family: var(--wt-font-family-mono); font-size: var(--wt-type-code-size); line-height: var(--wt-type-code-line-height); }
+  :not(pre) > code {
+    padding: 0 var(--wt-space-1);
+    border-radius: var(--wt-radius-xs);
+    background: var(--wt-bg-inset);
+    border: 1px solid var(--wt-border-subtle);
+    font-size: 0.875em;
+  }
+  kbd {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 20px; height: 20px; padding: 0 var(--wt-space-1);
+    border: 1px solid var(--wt-border-default); border-bottom-width: 2px;
+    border-radius: var(--wt-radius-xs);
+    font-family: var(--wt-font-family-sans); font-size: var(--wt-font-size-12); line-height: 1;
+    color: var(--wt-text-secondary); background: var(--wt-surface-default);
+  }
+  strong, b { font-weight: var(--wt-font-weight-semibold); }
+  small { font-size: var(--wt-type-body-sm-size); }
+}
+
+@layer utilities {
+  .wt-type-display-2xl, .wt-type-display-xl, .wt-type-display-lg { text-wrap: balance; }
+  .wt-type-display-2xl { font: var(--wt-type-display-2xl-weight) var(--wt-type-display-2xl-size) / var(--wt-type-display-2xl-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-display-2xl-tracking); }
+  .wt-type-display-xl { font: var(--wt-type-display-xl-weight) var(--wt-type-display-xl-size) / var(--wt-type-display-xl-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-display-xl-tracking); }
+  .wt-type-display-lg { font: var(--wt-type-display-lg-weight) var(--wt-type-display-lg-size) / var(--wt-type-display-lg-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-display-lg-tracking); }
+  .wt-type-h1 { font: var(--wt-type-h1-weight) var(--wt-type-h1-size) / var(--wt-type-h1-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h1-tracking); }
+  .wt-type-h2 { font: var(--wt-type-h2-weight) var(--wt-type-h2-size) / var(--wt-type-h2-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h2-tracking); }
+  .wt-type-h3 { font: var(--wt-type-h3-weight) var(--wt-type-h3-size) / var(--wt-type-h3-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h3-tracking); }
+  .wt-type-h4 { font: var(--wt-type-h4-weight) var(--wt-type-h4-size) / var(--wt-type-h4-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h4-tracking); }
+  .wt-type-h5 { font: var(--wt-type-h5-weight) var(--wt-type-h5-size) / var(--wt-type-h5-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h5-tracking); }
+  .wt-type-h6 { font: var(--wt-type-h6-weight) var(--wt-type-h6-size) / var(--wt-type-h6-line-height) var(--wt-font-family-display); letter-spacing: var(--wt-type-h6-tracking); }
+  .wt-type-body-lg { font: var(--wt-type-body-lg-weight) var(--wt-type-body-lg-size) / var(--wt-type-body-lg-line-height) var(--wt-font-family-sans); }
+  .wt-type-body { font: var(--wt-type-body-weight) var(--wt-type-body-size) / var(--wt-type-body-line-height) var(--wt-font-family-sans); }
+  .wt-type-body-sm { font: var(--wt-type-body-sm-weight) var(--wt-type-body-sm-size) / var(--wt-type-body-sm-line-height) var(--wt-font-family-sans); }
+  .wt-type-label { font: var(--wt-type-label-weight) var(--wt-type-label-size) / var(--wt-type-label-line-height) var(--wt-font-family-sans); }
+  .wt-type-label-sm { font: var(--wt-type-label-sm-weight) var(--wt-type-label-sm-size) / var(--wt-type-label-sm-line-height) var(--wt-font-family-sans); letter-spacing: var(--wt-type-label-sm-tracking); }
+  .wt-type-caption { font: var(--wt-type-caption-weight) var(--wt-type-caption-size) / var(--wt-type-caption-line-height) var(--wt-font-family-sans); letter-spacing: var(--wt-type-caption-tracking); }
+  .wt-type-meta { font: var(--wt-type-meta-weight) var(--wt-type-meta-size) / var(--wt-type-meta-line-height) var(--wt-font-family-sans); letter-spacing: var(--wt-type-meta-tracking); font-variant-numeric: tabular-nums; }
+  .wt-type-code { font: var(--wt-type-code-weight) var(--wt-type-code-size) / var(--wt-type-code-line-height) var(--wt-font-family-mono); }
+  .wt-measure { max-width: 68ch; }
+  .wt-text-secondary { color: var(--wt-text-secondary); }
+  .wt-text-muted { color: var(--wt-text-muted); }
+  .wt-text-accent { color: var(--wt-text-accent); }
+  .wt-tabular { font-variant-numeric: tabular-nums; }
+}

@@ -1,0 +1,38 @@
+/*
+ * Entry stylesheet. Cascade layers make precedence explicit, so specificity
+ * never decides which rule wins:
+ *   reset < tokens < base < components < utilities
+ * Component CSS files declare @layer components themselves.
+ */
+@import './layers.css';
+@import './reset.css';
+@import './tokens.css';
+@import './themes.css';
+@import './typography.css';
+@import './utilities.css';
+
+@layer base {
+  html { scroll-padding-top: calc(var(--wt-nav-height) + var(--wt-space-4)); }
+  ::selection { background: var(--wt-signal-solid); color: var(--wt-text-on-signal); }
+  html { accent-color: var(--wt-text-primary); scrollbar-color: var(--wt-border-control) var(--wt-bg-canvas); }
+  input, textarea { caret-color: var(--wt-signal-solid); }
+
+  /* One focus style everywhere: an ink ring on paper, a paper ring on ink. */
+  :focus-visible {
+    outline: var(--wt-border-width-strong) solid var(--wt-focus-ring);
+    outline-offset: 3px;
+  }
+  :focus:not(:focus-visible) { outline: none; }
+
+  a { color: inherit; }
+  hr { border: 0; border-top: 1px solid var(--wt-border-default); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

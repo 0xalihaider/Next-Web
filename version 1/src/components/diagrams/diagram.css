@@ -1,0 +1,45 @@
+/* Ink connects what software does. Only a person's step is coral. */
+@layer components {
+  .dg { display: grid; gap: var(--wt-space-5); margin: 0; min-width: 0; }
+  .dg figcaption { max-width: 68ch; color: var(--wt-text-secondary); }
+  .dg ol { list-style: none; margin: 0; padding: 0; }
+
+  .dg-node { display: grid; min-width: 0; padding: var(--wt-space-3) var(--wt-space-4); border: 1px solid var(--wt-border-ink); background: var(--wt-surface-default); }
+  .dg-node__kind { font-size: var(--wt-type-caption-size); color: var(--wt-text-secondary); }
+  .dg-node__title { font-weight: var(--wt-font-weight-medium); line-height: 1.3; }
+  .dg-node__detail { font-size: var(--wt-type-body-sm-size); line-height: 1.4; color: var(--wt-text-secondary); }
+  .dg-node[data-kind='person'] { border-color: var(--wt-signal-solid); background: var(--wt-signal-solid); color: var(--wt-text-on-signal); }
+  .dg-node[data-kind='person'] :is(.dg-node__kind, .dg-node__detail) { color: inherit; }
+
+  .dg-col + .dg-col::before, .dg-layer + .dg-layer::before, .dg-compare__after li + li::before, .dg-cycle li + li::before {
+    content: ''; position: absolute; left: var(--wt-space-6); top: calc(-1 * var(--wt-space-6)); width: var(--_w, var(--wt-signature-line)); height: var(--wt-space-6); background: var(--wt-text-primary);
+  }
+
+  .dg [data-live]::before { --_w: var(--wt-space-1); }
+
+  .dg-flow { display: grid; gap: var(--wt-space-6); }
+  .dg-col { position: relative; display: grid; gap: var(--wt-space-2); align-content: center; min-width: 0; }
+
+  .dg-layers { display: grid; gap: var(--wt-space-6); }
+  .dg-layer { position: relative; display: grid; gap: var(--wt-space-3); }
+  .dg-layer__name { font-weight: var(--wt-font-weight-medium); }
+  .dg-layer + .dg-layer .dg-layer__name { padding-left: var(--wt-space-10); }
+  .dg-layer + .dg-layer::before { height: calc(var(--wt-space-6) + 2.25rem); }
+  .dg-layer__nodes { display: grid; gap: var(--wt-space-2); grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); }
+
+  .dg-compare { display: grid; gap: var(--wt-space-10); }
+  .dg-compare__title { margin-bottom: var(--wt-space-4); font-weight: var(--wt-font-weight-medium); }
+  .dg-compare__before li { padding-block: var(--wt-space-4); border-top: 1px solid var(--wt-border-default); color: var(--wt-text-secondary); }
+  .dg-compare__after ol, .dg-cycle ol { display: grid; gap: var(--wt-space-6); }
+  .dg-compare__after li, .dg-cycle li { position: relative; }
+  .dg-cycle__return { margin-top: var(--wt-space-5); padding-top: var(--wt-space-3); border-top: var(--wt-signature-line) solid var(--wt-text-primary); }
+
+  @media (min-width: 56rem) {
+    .dg-flow, .dg-cycle ol { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); align-items: center; gap: var(--wt-space-10); }
+    .dg-col + .dg-col::before, .dg-cycle li + li::before { left: calc(-1 * var(--wt-space-10)); top: 50%; width: var(--wt-space-10); height: var(--_w, var(--wt-signature-line)); transform: translateY(-50%); }
+    .dg-layer, .dg-layer + .dg-layer { grid-template-columns: 9rem minmax(0, 1fr); align-items: center; }
+    .dg-layer + .dg-layer .dg-layer__name { padding-left: 0; }
+    .dg-layer + .dg-layer::before { left: calc(9rem + var(--wt-space-3) + var(--wt-space-6)); height: var(--wt-space-6); }
+    .dg-compare { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--wt-space-16); }
+  }
+}

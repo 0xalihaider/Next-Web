@@ -1,0 +1,7 @@
+@layer components {
+  .wt-logo { display: inline-flex; align-items: center; line-height: 0; flex-shrink: 0; }
+  .wt-logo img { height: var(--_h); width: auto; }
+  [data-theme='dark'] .wt-logo__on-light, [data-theme='light'] .wt-logo__on-dark { display: none; }
+  .wt-logo[data-ground='dark'] .wt-logo__on-light, .wt-logo[data-ground='light'] .wt-logo__on-dark { display: none !important; }
+  .wt-logo[data-ground='dark'] .wt-logo__on-dark, .wt-logo[data-ground='light'] .wt-logo__on-light { display: block !important; }
+}

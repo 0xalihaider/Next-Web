@@ -1,0 +1,388 @@
+{
+  "version": 2,
+  "icons": {
+    "pack": "forma-light-sharp",
+    "sizes": [
+      16,
+      20,
+      24
+    ],
+    "color": "currentColor",
+    "items": {
+      "ArrowRight": {
+        "id": "fedP7E6LX4ZW",
+        "commonName": "long-arrow-right",
+        "sheet": "site"
+      },
+      "ArrowUpRight": {
+        "id": "fedP7E6LX4ZW",
+        "commonName": "long-arrow-right",
+        "sheet": "site",
+        "rotate": -45
+      },
+      "ChevronDown": {
+        "id": "ZG5ezmIWV40M",
+        "commonName": "forward",
+        "sheet": "site",
+        "rotate": 90
+      },
+      "X": {
+        "id": "KoRfkqnBc6jo",
+        "commonName": "delete-sign",
+        "sheet": "site"
+      },
+      "Plus": {
+        "id": "TozenBAsr11W",
+        "commonName": "plus-math",
+        "sheet": "site"
+      },
+      "Check": {
+        "id": "1skoGGUUXjMl",
+        "commonName": "checkmark",
+        "sheet": "site"
+      },
+      "Play": {
+        "id": "NS72X8u4GV6q",
+        "commonName": "play",
+        "sheet": "site",
+        "pack": "forma-light"
+      },
+      "Pause": {
+        "id": "hMh53peucBvB",
+        "commonName": "pause",
+        "sheet": "site",
+        "pack": "forma-light"
+      },
+      "Camera": {
+        "id": "Blw3z2MlgZVg",
+        "commonName": "camera",
+        "sheet": "site"
+      },
+      "AppWindow": {
+        "id": "nppFtutKBp9W",
+        "commonName": "web-design",
+        "sheet": "site"
+      },
+      "Menu": {
+        "id": "NiFErCvVlTdr",
+        "commonName": "menu",
+        "sheet": "site"
+      },
+      "Info": {
+        "id": "a6SG1jvn9zap",
+        "commonName": "info",
+        "sheet": "site"
+      },
+      "CircleCheck": {
+        "id": "lJcA1OcvaS8W",
+        "commonName": "checked",
+        "sheet": "site"
+      },
+      "CircleAlert": {
+        "id": "UMTBqQOdGwGf",
+        "commonName": "high-priority",
+        "sheet": "site"
+      },
+      "TriangleAlert": {
+        "id": "9W708ZiTVgmq",
+        "commonName": "error",
+        "sheet": "site"
+      },
+      "Bot": {
+        "id": "zfM1mhtqXCiv",
+        "commonName": "bot",
+        "sheet": "site"
+      },
+      "Automation": {
+        "id": "YX7uI1IsKuou",
+        "commonName": "flow-chart",
+        "sheet": "site"
+      },
+      "Code": {
+        "id": "GKOsXXcZhBUe",
+        "commonName": "code",
+        "sheet": "site"
+      },
+      "Network": {
+        "id": "cDjBR8qTjfXz",
+        "commonName": "centralized-network",
+        "sheet": "site"
+      },
+      "Layers": {
+        "id": "x0SDqqNU37S8",
+        "commonName": "layers",
+        "sheet": "site"
+      },
+      "FileText": {
+        "id": "4tn3OKZWMu6f",
+        "commonName": "document",
+        "sheet": "site"
+      },
+      "Screens": {
+        "id": "djgPRN8NkQjt",
+        "commonName": "media-queries",
+        "sheet": "site"
+      },
+      "Parts": {
+        "id": "dTB0WNUyunf2",
+        "commonName": "paralell-workflow",
+        "sheet": "site"
+      },
+      "Reviewed": {
+        "id": "qFHccAFQA5jA",
+        "commonName": "test-passed",
+        "sheet": "site"
+      },
+      "ArrowUp": {
+        "id": "fedP7E6LX4ZW",
+        "commonName": "long-arrow-right",
+        "sheet": "system",
+        "rotate": -90
+      },
+      "ArrowDown": {
+        "id": "fedP7E6LX4ZW",
+        "commonName": "long-arrow-right",
+        "sheet": "system",
+        "rotate": 90
+      },
+      "ArrowDownRight": {
+        "id": "fedP7E6LX4ZW",
+        "commonName": "long-arrow-right",
+        "sheet": "system",
+        "rotate": 45
+      },
+      "ArrowUpDown": {
+        "id": "SekLXB5lvTLI",
+        "commonName": "sorting-arrows",
+        "sheet": "system"
+      },
+      "ChevronLeft": {
+        "id": "ZG5ezmIWV40M",
+        "commonName": "forward",
+        "sheet": "system",
+        "rotate": 180
+      },
+      "ChevronRight": {
+        "id": "ZG5ezmIWV40M",
+        "commonName": "forward",
+        "sheet": "system"
+      },
+      "Archive": {
+        "id": "tlE05rizA9A7",
+        "commonName": "box",
+        "sheet": "system"
+      },
+      "Bell": {
+        "id": "kGXPXvA8Atz6",
+        "commonName": "appointment-reminders",
+        "sheet": "system"
+      },
+      "BookOpen": {
+        "id": "Bva32m78zNYY",
+        "commonName": "open-book",
+        "sheet": "system"
+      },
+      "Box": {
+        "id": "tlE05rizA9A7",
+        "commonName": "box",
+        "sheet": "system"
+      },
+      "Brush": {
+        "id": "HjLt3eKBEu4a",
+        "commonName": "paint-brush",
+        "sheet": "system"
+      },
+      "Compass": {
+        "id": "u1A2nG6DfSb2",
+        "commonName": "compass",
+        "sheet": "site"
+      },
+      "Copy": {
+        "id": "iZn393iz5zcq",
+        "commonName": "copy",
+        "sheet": "system"
+      },
+      "Database": {
+        "id": "NiUptuyWvMnm",
+        "commonName": "database",
+        "sheet": "system"
+      },
+      "Download": {
+        "id": "UwxkG0Otu7hP",
+        "commonName": "download",
+        "sheet": "system"
+      },
+      "Eye": {
+        "id": "oKCuVJn91KSH",
+        "commonName": "visible",
+        "sheet": "system"
+      },
+      "EyeOff": {
+        "id": "LuTD5mfgbMdn",
+        "commonName": "invisible",
+        "sheet": "system"
+      },
+      "FormInput": {
+        "id": "3nLdmh85j1u7",
+        "commonName": "form",
+        "sheet": "system"
+      },
+      "GitBranch": {
+        "id": "pH3FOqUZtrio",
+        "commonName": "code-fork",
+        "sheet": "system"
+      },
+      "Inbox": {
+        "id": "vStReKQgeVB3",
+        "commonName": "inbox",
+        "sheet": "system"
+      },
+      "LayoutDashboard": {
+        "id": "odvpF7A00vh3",
+        "commonName": "control-panel",
+        "sheet": "system"
+      },
+      "Mail": {
+        "id": "2nPtCdCiMQjO",
+        "commonName": "new-post",
+        "sheet": "system"
+      },
+      "Megaphone": {
+        "id": "DfLffpiiyc1L",
+        "commonName": "megaphone",
+        "sheet": "system"
+      },
+      "MessageSquare": {
+        "id": "uKeToS8LGAeX",
+        "commonName": "speech-bubble",
+        "sheet": "system"
+      },
+      "Minus": {
+        "id": "q5QGKfUstuj3",
+        "commonName": "minus-math",
+        "sheet": "system"
+      },
+      "Moon": {
+        "id": "nGvYmP554vBb",
+        "commonName": "crescent-moon",
+        "sheet": "system"
+      },
+      "MoreHorizontal": {
+        "id": "eLeUIbxoC0YQ",
+        "commonName": "connection-status-off",
+        "sheet": "system"
+      },
+      "MousePointerClick": {
+        "id": "pJJTQJD8GI0j",
+        "commonName": "cursor-in-window",
+        "sheet": "system"
+      },
+      "Palette": {
+        "id": "5MT4o6jjBQJi",
+        "commonName": "paint-palette",
+        "sheet": "system"
+      },
+      "PanelTop": {
+        "id": "nppFtutKBp9W",
+        "commonName": "web-design",
+        "sheet": "system"
+      },
+      "Pencil": {
+        "id": "q0vjyHxzomIl",
+        "commonName": "edit",
+        "sheet": "system"
+      },
+      "RefreshCw": {
+        "id": "oR1FFnwKkQTR",
+        "commonName": "restart",
+        "sheet": "system"
+      },
+      "RotateCcw": {
+        "id": "oR1FFnwKkQTR",
+        "commonName": "restart",
+        "sheet": "system",
+        "flip": true
+      },
+      "Ruler": {
+        "id": "ZpbwTtdNjW6c",
+        "commonName": "ruler",
+        "sheet": "system"
+      },
+      "Search": {
+        "id": "HNqs6ySvgu0d",
+        "commonName": "search",
+        "sheet": "system"
+      },
+      "Server": {
+        "id": "xLT6u3z7l4LZ",
+        "commonName": "server",
+        "sheet": "system"
+      },
+      "Settings": {
+        "id": "66lkO3t5ACbD",
+        "commonName": "settings",
+        "sheet": "system"
+      },
+      "ShieldAlert": {
+        "id": "71kLwICBgCto",
+        "commonName": "warning-shield",
+        "sheet": "system"
+      },
+      "ShieldCheck": {
+        "id": "OEVLvINKrUIR",
+        "commonName": "security-checked",
+        "sheet": "system"
+      },
+      "Sparkles": {
+        "id": "GFBPKxTD7mkm",
+        "commonName": "sparkling",
+        "sheet": "system"
+      },
+      "Sun": {
+        "id": "8gmhfnYGKE8G",
+        "commonName": "sun",
+        "sheet": "system"
+      },
+      "ThumbsDown": {
+        "id": "H0QoHInawU4f",
+        "commonName": "thumbs-down",
+        "sheet": "system"
+      },
+      "ThumbsUp": {
+        "id": "BNdcRRP0jXoA",
+        "commonName": "thumb-up",
+        "sheet": "system"
+      },
+      "Trash2": {
+        "id": "mNxh6OA1PWmh",
+        "commonName": "trash",
+        "sheet": "system"
+      },
+      "Type": {
+        "id": "D8zyX5eBM8Ld",
+        "commonName": "text",
+        "sheet": "system"
+      },
+      "Webhook": {
+        "id": "ENIpzY8bOJcj",
+        "commonName": "api",
+        "sheet": "site"
+      },
+      "Workflow": {
+        "id": "ZVY9BdIYx2YH",
+        "commonName": "workflow",
+        "sheet": "site"
+      },
+      "Wrench": {
+        "id": "jBAfUBstvW35",
+        "commonName": "support",
+        "sheet": "system"
+      },
+      "Globe": {
+        "id": "IIvpMtHzBsZb",
+        "commonName": "internet",
+        "sheet": "site"
+      }
+    }
+  }
+}

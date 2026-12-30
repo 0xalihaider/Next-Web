@@ -1,0 +1,369 @@
+{
+  "checking-the-work": {
+    "width": 1600,
+    "height": 1200,
+    "alt": "A hand pointing at a line of code on a large dark screen, checking what the software will do",
+    "focus": "100% 50%",
+    "source": {
+      "page": "https://www.shopify.com/stock-photos/photos/finger-pointing-at-javascript-code",
+      "file": "https://burst.shopifycdn.com/photos/finger-pointing-at-javascript-code.jpg",
+      "by": "Shopify Partners",
+      "library": "Burst",
+      "licence": "Burst Some Rights Reserved",
+      "terms": "https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved",
+      "original": [
+        5760,
+        3840
+      ]
+    },
+    "edit": {
+      "crop": [
+        0.111,
+        0,
+        1
+      ],
+      "grade": {
+        "gamma": 1.1,
+        "light": [
+          0.72,
+          0.45,
+          1.0
+        ],
+        "falloff": 0.55
+      }
+    }
+  },
+  "two-machines": {
+    "width": 1600,
+    "height": 1200,
+    "alt": "Hands working on one laptop beside a second one, in low light",
+    "focus": "45% 50%",
+    "source": {
+      "page": "https://freestocks.org/photo/man-working-two-notebooks/",
+      "file": "https://freestocks.org/fs/wp-content/uploads/2018/01/man_working_on_two_notebooks.jpg",
+      "by": "Freestocks",
+      "library": "Freestocks",
+      "licence": "CC0",
+      "terms": "https://freestocks.org/about/",
+      "original": [
+        5081,
+        3387
+      ]
+    },
+    "edit": {
+      "crop": [
+        0.17,
+        0.245,
+        0.84
+      ],
+      "grade": {
+        "exposure": 1.05,
+        "gamma": 1.12,
+        "light": [
+          0.45,
+          0.4,
+          1.0
+        ],
+        "falloff": 0.5,
+        "cool": 0.3,
+        "keep": 0.7
+      }
+    }
+  },
+  "app-in-hand": {
+    "width": 1600,
+    "height": 1200,
+    "alt": "Two hands using an application on a phone at a table",
+    "focus": "38% 50%",
+    "source": {
+      "page": "https://freestocks.org/photo/iphone-x-female-hands-3/",
+      "file": "https://freestocks.org/fs/wp-content/uploads/2018/02/iphone_x_in_female_hands_3.jpg",
+      "by": "Joanna Malinowska",
+      "library": "Freestocks",
+      "licence": "CC0",
+      "terms": "https://freestocks.org/about/",
+      "original": [
+        5472,
+        3648
+      ]
+    },
+    "edit": {
+      "crop": [
+        0.15,
+        0.08,
+        0.84
+      ],
+      "grade": {
+        "exposure": 0.8,
+        "gamma": 1.5,
+        "light": [
+          0.42,
+          0.45,
+          0.85
+        ],
+        "falloff": 0.75
+      }
+    }
+  },
+  "writing-software": {
+    "width": 1600,
+    "height": 1200,
+    "alt": "A developer in headphones writing code on a laptop, seen over the shoulder",
+    "focus": "12% 50%",
+    "source": {
+      "page": "https://www.shopify.com/stock-photos/photos/software-developer-on-php-code",
+      "file": "https://burst.shopifycdn.com/photos/software-developer-on-php-code.jpg",
+      "by": "Sarah Pflug",
+      "library": "Burst",
+      "licence": "Burst Some Rights Reserved",
+      "terms": "https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved",
+      "original": [
+        5760,
+        3840
+      ]
+    },
+    "edit": {
+      "crop": [
+        0,
+        0,
+        0.889
+      ],
+      "grade": {
+        "exposure": 0.85,
+        "gamma": 1.4,
+        "light": [
+          0.3,
+          0.5,
+          0.95
+        ],
+        "falloff": 0.7
+      }
+    }
+  },
+  "one-entry": {
+    "width": 2000,
+    "height": 1500,
+    "alt": "Hands typing on a laptop at a dark desk, lit from the side",
+    "focus": "70% 50%",
+    "source": {
+      "page": "https://isorepublic.com/photo/web-design-on-computer/",
+      "file": "https://isorepublic.com/wp-content/uploads/2018/11/shotstash_0085-1.jpg",
+      "by": "Shotstash",
+      "library": "ISO Republic",
+      "licence": "CC0",
+      "terms": "https://isorepublic.com/license/",
+      "original": [
+        2100,
+        1402
+      ]
+    },
+    "edit": {
+      "crop": [
+        0.111,
+        0,
+        1
+      ],
+      "grade": {
+        "exposure": 0.95,
+        "gamma": 1.15,
+        "light": [
+          0.6,
+          0.45,
+          1.0
+        ],
+        "falloff": 0.5
+      }
+    }
+  },
+  "code-and-documentation": {
+    "width": 1600,
+    "height": 1200,
+    "alt": "Two people comparing code on a monitor with documentation on a laptop",
+    "source": {
+      "page": "https://www.shopify.com/stock-photos/photos/developer-reviewing-javascript",
+      "file": "https://burst.shopifycdn.com/photos/developer-reviewing-javascript.jpg",
+      "by": "Sarah Pflug",
+      "library": "Burst",
+      "licence": "Burst Some Rights Reserved",
+      "terms": "https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved",
+      "original": [
+        5760,
+        3840
+      ]
+    },
+    "edit": {
+      "crop": [
+        0.05,
+        0.12,
+        0.83
+      ],
+      "soften": [
+        [
+          0.124,
+          0.752
+        ],
+        [
+          0.574,
+          0.79
+        ],
+        [
+          0.58,
+          1
+        ],
+        [
+          0.106,
+          1
+        ]
+      ],
+      "grade": {
+        "exposure": 0.8,
+        "gamma": 1.35,
+        "light": [
+          0.45,
+          0.45,
+          1.0
+        ],
+        "falloff": 0.6
+      }
+    }
+  },
+  "designing-the-product": {
+    "width": 1600,
+    "height": 1200,
+    "alt": "Hands on a laptop with a web page layout on its screen, beside a lamp at dusk",
+    "source": {
+      "page": "https://isorepublic.com/photo/woman-web-designer-on-macbook/",
+      "file": "https://isorepublic.com/wp-content/uploads/2018/11/shotstash_0119-1.jpg",
+      "by": "Shotstash",
+      "library": "ISO Republic",
+      "licence": "CC0",
+      "terms": "https://isorepublic.com/license/",
+      "original": [
+        2100,
+        1402
+      ]
+    },
+    "edit": {
+      "crop": [
+        0.111,
+        0,
+        1
+      ],
+      "grade": {
+        "exposure": 0.9,
+        "gamma": 1.25,
+        "light": [
+          0.6,
+          0.5,
+          1.0
+        ],
+        "falloff": 0.55
+      }
+    }
+  },
+  "drawing-the-plan": {
+    "width": 1600,
+    "height": 1200,
+    "alt": "A person drawing how a system fits together in a notebook, beside a laptop",
+    "source": {
+      "page": "https://www.shopify.com/stock-photos/photos/software-programming-plan",
+      "file": "https://burst.shopifycdn.com/photos/software-programming-plan.jpg",
+      "by": "Sarah Pflug",
+      "library": "Burst",
+      "licence": "Burst Some Rights Reserved",
+      "terms": "https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved",
+      "original": [
+        5760,
+        3840
+      ]
+    },
+    "edit": {
+      "crop": [
+        0.111,
+        0,
+        1
+      ],
+      "grade": {
+        "exposure": 0.95,
+        "gamma": 1.2,
+        "light": [
+          0.55,
+          0.5,
+          1.0
+        ],
+        "falloff": 0.5
+      }
+    }
+  },
+  "lit-screen": {
+    "width": 2000,
+    "height": 1500,
+    "alt": "A half-open laptop glowing red and pink in the dark",
+    "source": {
+      "page": "https://www.shopify.com/stock-photos/photos/portrait-of-illuminated-laptop",
+      "file": "https://burst.shopifycdn.com/photos/portrait-of-illuminated-laptop.jpg",
+      "by": "Matthew Henry",
+      "library": "Burst",
+      "licence": "Burst Some Rights Reserved",
+      "terms": "https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved",
+      "original": [
+        4247,
+        6370
+      ]
+    },
+    "edit": {
+      "crop": [
+        0.03,
+        0.345,
+        0.97
+      ],
+      "grade": {
+        "light": [
+          0.52,
+          0.62,
+          0.78
+        ],
+        "falloff": 1
+      }
+    }
+  },
+  "engineers-reviewing": {
+    "width": 2880,
+    "height": 1680,
+    "alt": "Two engineers, seen from behind, reviewing code together on their monitors",
+    "focus": "78% 50%",
+    "source": {
+      "page": "https://www.shopify.com/stock-photos/photos/programmers-reviewing-code-on-computer",
+      "file": "https://burst.shopifycdn.com/photos/programmers-reviewing-code-on-computer.jpg",
+      "by": "Sarah Pflug",
+      "library": "Burst",
+      "licence": "Burst Some Rights Reserved",
+      "terms": "https://www.shopify.com/stock-photos/licenses/shopify-some-rights-reserved",
+      "original": [
+        5760,
+        3840
+      ]
+    },
+    "edit": {
+      "place": [
+        0.875,
+        0.24,
+        0.0
+      ],
+      "grade": {
+        "exposure": 0.78,
+        "gamma": 1.45,
+        "light": [
+          0.68,
+          0.55,
+          0.95
+        ],
+        "falloff": 0.75,
+        "fade": [
+          0.24,
+          0.48
+        ]
+      }
+    }
+  }
+}

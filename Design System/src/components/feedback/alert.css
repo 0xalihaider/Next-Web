@@ -1,0 +1,17 @@
+@layer components {
+
+  .wt-alert {
+    display: grid; grid-template-columns: auto 1fr auto; gap: var(--wt-space-3); align-items: start;
+    padding: var(--wt-space-4); border-radius: var(--wt-radius-sm);
+    border: 1px solid var(--_border, var(--wt-border-default));
+    background: var(--_bg, var(--wt-surface-default)); color: var(--wt-text-primary);
+  }
+  .wt-alert > svg { width: 20px; height: 20px; color: var(--_fg, var(--wt-text-secondary)); margin-top: 2px; }
+  .wt-alert__title { font: var(--wt-type-label-weight) var(--wt-type-label-size) / 1.5 var(--wt-font-family-sans); }
+  .wt-alert__body { font-size: var(--wt-type-body-sm-size); line-height: var(--wt-type-body-sm-line-height); color: var(--wt-text-secondary); }
+  .wt-alert__actions { margin-top: var(--wt-space-3); display: flex; gap: var(--wt-space-2); flex-wrap: wrap; }
+  .wt-alert[data-tone='success'] { --_fg: var(--wt-status-success-fg); --_bg: var(--wt-status-success-bg); --_border: var(--wt-status-success-border); }
+  .wt-alert[data-tone='warning'] { --_fg: var(--wt-status-warning-fg); --_bg: var(--wt-status-warning-bg); --_border: var(--wt-status-warning-border); }
+  .wt-alert[data-tone='danger'] { --_fg: var(--wt-status-danger-fg); --_bg: var(--wt-status-danger-bg); --_border: var(--wt-status-danger-border); }
+  .wt-alert[data-tone='info'] { --_fg: var(--wt-status-info-fg); --_bg: var(--wt-status-info-bg); --_border: var(--wt-status-info-border); }
+}

@@ -1,0 +1,11 @@
+@layer components {
+  .fig { --_run: var(--wt-signature-line); --_hold: var(--wt-signature-hold); display: block; width: 100%; height: auto; overflow: visible; }
+  .fig[data-size='lg'] { --_run: 3px; --_hold: 12px; }
+  .fig path { fill: none; vector-effect: non-scaling-stroke; stroke-linejoin: miter; }
+  .fig-run { stroke: var(--wt-text-primary); stroke-width: var(--_run); }
+  .fig-hold { stroke: var(--wt-signal-solid); stroke-width: var(--_hold); }
+  @media (prefers-reduced-motion: no-preference) {
+    .fig[data-size='lg'] { animation: fig-in var(--wt-duration-draw) var(--wt-easing-in-out); }
+  }
+  @keyframes fig-in { from { clip-path: inset(-10% calc(100% + 60rem) -10% -60rem); } to { clip-path: inset(-10% -60rem); } }
+}

@@ -1,0 +1,694 @@
+{
+  "vercel/homepage desktop": {
+    "status": 200,
+    "finalUrl": "https://vercel.com/",
+    "height": 5333,
+    "frames": 6,
+    "animations": [
+      "transition:opacity"
+    ],
+    "title": "Agentic Infrastructure - Vercel",
+    "h1": {
+      "size": "64px",
+      "weight": "400",
+      "tracking": "-3.84px",
+      "leading": "64px",
+      "family": "GeistSans"
+    },
+    "h2": {
+      "size": "56px",
+      "weight": "450",
+      "tracking": "-3.36px",
+      "leading": "56px",
+      "family": "GeistSans"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "GeistSans"
+    },
+    "words": 135,
+    "videos": 0,
+    "canvases": 2,
+    "transitions": [
+      [
+        "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+        80
+      ],
+      [
+        "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        49
+      ],
+      [
+        "1s ease",
+        1
+      ]
+    ]
+  },
+  "vercel/homepage mobile": {
+    "status": 200,
+    "finalUrl": "https://vercel.com/",
+    "height": 4997,
+    "frames": 6,
+    "animations": [
+      "transition:opacity",
+      "marquee"
+    ],
+    "title": "Agentic Infrastructure - Vercel",
+    "h1": {
+      "size": "48px",
+      "weight": "400",
+      "tracking": "-2.88px",
+      "leading": "56px",
+      "family": "GeistSans"
+    },
+    "h2": {
+      "size": "32px",
+      "weight": "450",
+      "tracking": "-1.6px",
+      "leading": "40px",
+      "family": "GeistSans"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "GeistSans"
+    },
+    "words": 95,
+    "videos": 0,
+    "canvases": 2,
+    "transitions": [
+      [
+        "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+        80
+      ],
+      [
+        "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        49
+      ],
+      [
+        "1s ease",
+        1
+      ]
+    ]
+  },
+  "vercel/platform desktop": {
+    "status": 200,
+    "finalUrl": "https://vercel.com/platform",
+    "height": 7709,
+    "frames": 9,
+    "animations": [],
+    "title": "Platform - Vercel",
+    "h1": {
+      "size": "64px",
+      "weight": "450",
+      "tracking": "-3.84px",
+      "leading": "64px",
+      "family": "GeistSans"
+    },
+    "h2": {
+      "size": "56px",
+      "weight": "450",
+      "tracking": "-3.36px",
+      "leading": "56px",
+      "family": "GeistSans"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "GeistSans"
+    },
+    "words": 756,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        101
+      ],
+      [
+        "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+        80
+      ],
+      [
+        "1s ease",
+        1
+      ]
+    ]
+  },
+  "vercel/platform mobile": {
+    "status": 200,
+    "finalUrl": "https://vercel.com/platform",
+    "height": 11865,
+    "frames": 15,
+    "animations": [],
+    "title": "Platform - Vercel",
+    "h1": {
+      "size": "40px",
+      "weight": "450",
+      "tracking": "-2.4px",
+      "leading": "48px",
+      "family": "GeistSans"
+    },
+    "h2": {
+      "size": "32px",
+      "weight": "450",
+      "tracking": "-1.28px",
+      "leading": "40px",
+      "family": "GeistSans"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "GeistSans"
+    },
+    "words": 745,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        101
+      ],
+      [
+        "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+        80
+      ],
+      [
+        "1s ease",
+        1
+      ]
+    ]
+  },
+  "vercel/ai desktop": {
+    "status": 200,
+    "finalUrl": "https://vercel.com/ai",
+    "height": 7114,
+    "frames": 8,
+    "animations": [
+      "fade-in",
+      "spinner-opacity",
+      "thinking-loader",
+      "transition:opacity",
+      "transition:scale"
+    ],
+    "title": "AI apps and agents - Vercel",
+    "h1": {
+      "size": "64px",
+      "weight": "450",
+      "tracking": "-3.84px",
+      "leading": "64px",
+      "family": "GeistSans"
+    },
+    "h2": {
+      "size": "56px",
+      "weight": "450",
+      "tracking": "-3.36px",
+      "leading": "56px",
+      "family": "GeistSans"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "GeistSans"
+    },
+    "words": 609,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+        80
+      ],
+      [
+        "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        58
+      ],
+      [
+        "1s ease",
+        1
+      ]
+    ]
+  },
+  "vercel/ai mobile": {
+    "status": 200,
+    "finalUrl": "https://vercel.com/ai",
+    "height": 9556,
+    "frames": 12,
+    "animations": [
+      "marquee",
+      "fade-in",
+      "spinner-opacity",
+      "thinking-loader"
+    ],
+    "title": "AI apps and agents - Vercel",
+    "h1": {
+      "size": "40px",
+      "weight": "450",
+      "tracking": "-2.4px",
+      "leading": "48px",
+      "family": "GeistSans"
+    },
+    "h2": {
+      "size": "32px",
+      "weight": "450",
+      "tracking": "-1.28px",
+      "leading": "40px",
+      "family": "GeistSans"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "GeistSans"
+    },
+    "words": 598,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+        80
+      ],
+      [
+        "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        58
+      ],
+      [
+        "1s ease",
+        1
+      ]
+    ]
+  },
+  "vercel/about desktop": {
+    "status": 200,
+    "finalUrl": "https://vercel.com/about",
+    "height": 5562,
+    "frames": 7,
+    "animations": [],
+    "title": "About Us - Vercel",
+    "h1": {
+      "size": "64px",
+      "weight": "450",
+      "tracking": "-3.84px",
+      "leading": "64px",
+      "family": "GeistSans"
+    },
+    "h2": {
+      "size": "56px",
+      "weight": "450",
+      "tracking": "-3.36px",
+      "leading": "56px",
+      "family": "GeistSans"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "GeistSans"
+    },
+    "words": 236,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+        80
+      ],
+      [
+        "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        46
+      ],
+      [
+        "1s ease",
+        1
+      ]
+    ]
+  },
+  "vercel/about mobile": {
+    "status": 200,
+    "finalUrl": "https://vercel.com/about",
+    "height": 9867,
+    "frames": 12,
+    "animations": [],
+    "title": "About Us - Vercel",
+    "h1": {
+      "size": "40px",
+      "weight": "450",
+      "tracking": "-2.4px",
+      "leading": "48px",
+      "family": "GeistSans"
+    },
+    "h2": {
+      "size": "32px",
+      "weight": "450",
+      "tracking": "-1.28px",
+      "leading": "40px",
+      "family": "GeistSans"
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "GeistSans"
+    },
+    "words": 225,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.1s cubic-bezier(0.4, 0, 0.2, 1)",
+        80
+      ],
+      [
+        "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+        46
+      ],
+      [
+        "1s ease",
+        1
+      ]
+    ]
+  },
+  "linear/homepage desktop": {
+    "status": 200,
+    "finalUrl": "https://linear.app/",
+    "height": 8819,
+    "frames": 10,
+    "animations": [
+      "vJC9Aa_frameSettle",
+      "_1pOi_G_composerParallax",
+      "_1pOi_G_blink"
+    ],
+    "title": "Linear – Plan, build, and review software",
+    "h1": {
+      "size": "44px",
+      "weight": "590",
+      "tracking": "-0.44px",
+      "leading": "44px",
+      "family": "\"Inter Variable\""
+    },
+    "h2": {
+      "size": "32px",
+      "weight": "590",
+      "tracking": "-0.16px",
+      "leading": "40px",
+      "family": "\"Inter Variable\""
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "\"Inter Variable\""
+    },
+    "words": 619,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.15s ease, ease, ease",
+        88
+      ],
+      [
+        "0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        50
+      ],
+      [
+        "0.1s ease",
+        36
+      ],
+      [
+        "0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        18
+      ]
+    ]
+  },
+  "linear/homepage mobile": {
+    "status": 200,
+    "finalUrl": "https://linear.app/",
+    "height": 9495,
+    "frames": 12,
+    "animations": [
+      "vJC9Aa_frameSettle",
+      "xt7VyG_scroll",
+      "xt7VyG_scroll-abs"
+    ],
+    "title": "Linear – Plan, build, and review software",
+    "h1": {
+      "size": "24px",
+      "weight": "590",
+      "tracking": "-0.288px",
+      "leading": "31.92px",
+      "family": "\"Inter Variable\""
+    },
+    "h2": {
+      "size": "20px",
+      "weight": "590",
+      "tracking": "-0.1px",
+      "leading": "28px",
+      "family": "\"Inter Variable\""
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "\"Inter Variable\""
+    },
+    "words": 574,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.15s ease, ease, ease",
+        88
+      ],
+      [
+        "0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        50
+      ],
+      [
+        "0.1s ease",
+        36
+      ],
+      [
+        "0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        18
+      ]
+    ]
+  },
+  "linear/homepage-alt desktop": {
+    "status": 200,
+    "finalUrl": "https://linear.app/homepage",
+    "height": 8819,
+    "frames": 10,
+    "animations": [
+      "vJC9Aa_frameSettle",
+      "_1pOi_G_composerParallax",
+      "_1pOi_G_blink"
+    ],
+    "title": "Linear – Plan, build, and review software",
+    "h1": {
+      "size": "44px",
+      "weight": "590",
+      "tracking": "-0.44px",
+      "leading": "44px",
+      "family": "\"Inter Variable\""
+    },
+    "h2": {
+      "size": "32px",
+      "weight": "590",
+      "tracking": "-0.16px",
+      "leading": "40px",
+      "family": "\"Inter Variable\""
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "\"Inter Variable\""
+    },
+    "words": 619,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.15s ease, ease, ease",
+        88
+      ],
+      [
+        "0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        50
+      ],
+      [
+        "0.1s ease",
+        36
+      ],
+      [
+        "0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        18
+      ]
+    ]
+  },
+  "linear/homepage-alt mobile": {
+    "status": 200,
+    "finalUrl": "https://linear.app/homepage",
+    "height": 9495,
+    "frames": 12,
+    "animations": [
+      "vJC9Aa_frameSettle",
+      "xt7VyG_scroll",
+      "xt7VyG_scroll-abs"
+    ],
+    "title": "Linear – Plan, build, and review software",
+    "h1": {
+      "size": "24px",
+      "weight": "590",
+      "tracking": "-0.288px",
+      "leading": "31.92px",
+      "family": "\"Inter Variable\""
+    },
+    "h2": {
+      "size": "20px",
+      "weight": "590",
+      "tracking": "-0.1px",
+      "leading": "28px",
+      "family": "\"Inter Variable\""
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "\"Inter Variable\""
+    },
+    "words": 574,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.15s ease, ease, ease",
+        88
+      ],
+      [
+        "0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        50
+      ],
+      [
+        "0.1s ease",
+        36
+      ],
+      [
+        "0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        18
+      ]
+    ]
+  },
+  "linear/releases desktop": {
+    "status": 200,
+    "finalUrl": "https://linear.app/releases/2026",
+    "height": 5168,
+    "frames": 6,
+    "animations": [],
+    "title": "The new Linear",
+    "h1": {
+      "size": "20px",
+      "weight": "590",
+      "tracking": "-0.24px",
+      "leading": "28px",
+      "family": "\"Inter Variable\""
+    },
+    "h2": {
+      "size": "15px",
+      "weight": "510",
+      "tracking": "-0.165px",
+      "leading": "24px",
+      "family": "\"Inter Variable\""
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "\"Inter Variable\""
+    },
+    "words": 369,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.1s ease",
+        36
+      ],
+      [
+        "0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        16
+      ],
+      [
+        "0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        8
+      ]
+    ]
+  },
+  "linear/releases mobile": {
+    "status": 200,
+    "finalUrl": "https://linear.app/releases/2026",
+    "height": 6468,
+    "frames": 8,
+    "animations": [],
+    "title": "The new Linear",
+    "h1": {
+      "size": "20px",
+      "weight": "590",
+      "tracking": "-0.24px",
+      "leading": "28px",
+      "family": "\"Inter Variable\""
+    },
+    "h2": {
+      "size": "15px",
+      "weight": "510",
+      "tracking": "-0.165px",
+      "leading": "24px",
+      "family": "\"Inter Variable\""
+    },
+    "body": {
+      "size": "16px",
+      "weight": "400",
+      "tracking": "normal",
+      "leading": "24px",
+      "family": "\"Inter Variable\""
+    },
+    "words": 364,
+    "videos": 0,
+    "canvases": 0,
+    "transitions": [
+      [
+        "0.1s ease",
+        36
+      ],
+      [
+        "0.16s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        16
+      ],
+      [
+        "0.1s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+        8
+      ]
+    ]
+  }
+}

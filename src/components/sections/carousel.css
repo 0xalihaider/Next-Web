@@ -1,0 +1,23 @@
+/* A row of large cards, running off the right of the window. Tokens only. */
+@layer components {
+  .s-band:has(.car) { overflow-x: clip; }
+  .car { --_edge: max(var(--wt-container-gutter), (100vw - var(--wt-size-container)) / 2); --_gap: var(--wt-space-3); }
+  .car__go { display: flex; justify-content: flex-end; gap: var(--wt-space-2); margin-bottom: var(--wt-space-5); }
+  .car__go[data-idle] { display: none; }
+  .car__go .wt-button { width: 3rem; height: 3rem; }
+  .car__go .wt-button:first-child svg { transform: scaleX(-1); }
+  .car__go [aria-disabled='true'] { opacity: 0.4; cursor: default; }
+  @media (scripting: none) { .car__go { display: none; } }
+
+  .car__list { display: grid; grid-auto-flow: column; grid-auto-columns: min(82vw, 21rem); gap: var(--_gap); margin: 0 calc(50% - 50vw); padding: 0 var(--_edge); list-style: none; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--_edge); scrollbar-width: none; }
+  .car__list > li { scroll-snap-align: start; min-width: 0; }
+  .car__list[data-drag] { scroll-snap-type: none; cursor: grabbing; user-select: none; }
+  .car__list[data-drag] a { cursor: grabbing; }
+
+  @media (min-width: 48rem) { .car { --_gap: var(--wt-space-5); } .car__list { grid-auto-columns: 42vw; } }
+  /* Three whole cards and the edge of a fourth. */
+  @media (min-width: 64rem) {
+    .car__list { grid-auto-columns: clamp(18rem, 28.4vw, 28.5rem); }
+    .s-heading[data-split] + .car .car__go { margin-top: calc(var(--wt-space-6) * -1); }
+  }
+}

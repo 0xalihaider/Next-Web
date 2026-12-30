@@ -1,0 +1,5 @@
+/* Written by scripts/icons.mjs. A sheet is downloaded only on a page that shows one of its icons. */
+@layer components {
+  .wt-icon[data-sheet='site'] { mask-image: url('./site.png'); mask-size: 3475% 100%; }
+  .wt-icon[data-sheet='system'] { mask-image: url('./system.png'); mask-size: 5600% 100%; }
+}

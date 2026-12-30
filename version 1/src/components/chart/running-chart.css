@@ -1,0 +1,63 @@
+/* The running chart. Ink lines are software moving work; coral holds are work waiting for a person. */
+@layer components {
+  .rc { margin: 0; }
+  .rc__bar { display: grid; gap: var(--wt-space-4) var(--wt-space-10); align-items: center; padding: var(--wt-space-4) var(--_page-gutter); }
+  .rc fieldset { display: inline-flex; justify-self: start; margin: 0; padding: 0; border: 1px solid var(--wt-border-ink); }
+  .rc label { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding-inline: var(--wt-space-5); font-weight: var(--wt-font-weight-medium); cursor: pointer; transition: background-color var(--wt-duration-base) var(--wt-easing-out), color var(--wt-duration-base) var(--wt-easing-out); }
+  .rc input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+  .rc label:has(:checked) { background: var(--wt-bg-inverse); color: var(--wt-text-inverse); }
+  .rc label:has(:focus-visible) { outline: 2px solid var(--wt-focus-ring); outline-offset: 3px; z-index: 1; }
+  .rc__words p { color: var(--wt-text-secondary); text-wrap: pretty; }
+  .rc__words b { font-weight: var(--wt-font-weight-medium); color: var(--wt-text-primary); }
+  .rc__key { display: flex; flex-wrap: wrap; gap: var(--wt-space-1) var(--wt-space-5); font-size: var(--wt-type-body-sm-size); color: var(--wt-text-secondary); white-space: nowrap; }
+  .rc__key span { display: inline-flex; align-items: center; gap: var(--wt-space-2); }
+  .rc__key span::before { content: ''; width: 24px; height: var(--wt-signature-line); background: var(--wt-text-primary); }
+  .rc__key [data-key='run']::before { transform: rotate(60deg); width: 18px; }
+  .rc__key [data-key='hold']::before { height: var(--wt-signature-hold); background: var(--wt-signal-solid); }
+  .rc figcaption { padding: var(--wt-space-3) var(--_page-gutter) 0; font-size: var(--wt-type-caption-size); color: var(--wt-text-muted); }
+
+  .rc svg { display: block; width: 100%; height: auto; overflow: hidden; }
+  .rc path { fill: none; vector-effect: non-scaling-stroke; }
+  .rc-grid { stroke: var(--wt-border-subtle); }
+  .rc-hour { stroke: var(--wt-border-default); }
+  .rc-row { stroke: var(--wt-border-strong); }
+  .rc-run { stroke: var(--wt-text-primary); stroke-width: var(--wt-signature-line); }
+  .rc-hold { stroke: var(--wt-signal-solid); stroke-width: var(--wt-signature-hold); }
+  /* A queue has to show its layers, so each invoice in it is drawn thinner than a single hold. */
+  .rc-lines[data-mode='hand'] .rc-hold { stroke-width: 4px; }
+
+  .rc__wide { display: grid; grid-template-columns: calc(var(--_page-gutter) + 6rem) minmax(0, 1fr); border-block: 1px solid var(--wt-border-ink); background: var(--wt-bg-inset); }
+  .rc__stations, .rc__plot { position: relative; }
+  .rc__stations span, .rc__hour, .rc__note { position: absolute; font-size: var(--wt-type-body-sm-size); line-height: 1; font-variant-numeric: tabular-nums; }
+  .rc__stations span { left: var(--_page-gutter); font-weight: var(--wt-font-weight-medium); transform: translateY(-50%); }
+  .rc__hour { top: var(--wt-space-1); padding: var(--wt-space-1) var(--wt-space-1); font-size: var(--wt-type-caption-size); color: var(--wt-text-muted); }
+  .rc__note { padding-top: var(--wt-space-3); line-height: 1.3; color: var(--wt-text-secondary); width: 12.5%; }
+  .rc__note b { display: block; color: var(--wt-text-accent); font-weight: var(--wt-font-weight-semibold); }
+
+  .rc__tall { display: none; }
+  .rc:has([value='system']:checked) [data-mode='hand'], .rc:has([value='hand']:checked) [data-mode='system'] { display: none; }
+
+  @media (min-width: 64rem) {
+    .rc__bar { grid-template-columns: auto minmax(0, 1fr) auto; }
+  }
+  @media (max-width: 79.99rem) { .rc__note { display: none; } }
+  @media (max-width: 47.99rem) {
+    .rc fieldset { display: grid; justify-self: stretch; grid-template-columns: 1fr 1fr; }
+    .rc label { justify-content: center; }
+    .rc__wide { display: none; }
+    .rc__tall { display: block; border-block: 1px solid var(--wt-border-ink); background: var(--wt-bg-inset); }
+    .rc__tall > div { position: relative; }
+    .rc__heads { display: grid; grid-template-columns: repeat(5, 1fr); padding-block: var(--wt-space-2); border-bottom: 1px solid var(--wt-border-ink); font-size: var(--wt-type-caption-size); font-weight: var(--wt-font-weight-medium); text-align: center; }
+    .rc__tall .rc__hour { left: auto; right: 0; top: auto; background: var(--wt-bg-inset); }
+  }
+
+  /* The morning plays once, left to right (down on a phone), at the pace of a clock. Switching replays it. */
+  @media (prefers-reduced-motion: no-preference) {
+    .rc-lines { animation: rc-day 1100ms var(--wt-easing-out); }
+    .rc__tall .rc-lines { animation-name: rc-day-tall; }
+    .rc__note { animation: rc-note var(--wt-duration-slower) var(--wt-easing-out) 700ms backwards; }
+  }
+  @keyframes rc-day { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  @keyframes rc-day-tall { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+  @keyframes rc-note { from { opacity: 0; } }
+}

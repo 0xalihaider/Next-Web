@@ -1,0 +1,45 @@
+@layer components {
+  .run { background: var(--wt-bg-inset); }
+  .run__body { display: grid; grid-template-columns: minmax(0, 1fr); }
+
+  /* The same line as the chart, stood upright: ink where it moved, coral where it waits. */
+  .run__steps { display: grid; list-style: none; margin: 0; padding: var(--wt-space-5) var(--wt-space-4); }
+  .run__steps li { --_line: var(--wt-text-primary); --_w: var(--wt-signature-line); position: relative; display: grid; grid-template-columns: 3.25rem minmax(0, 1fr) auto; column-gap: var(--wt-space-6); align-content: start; padding-bottom: var(--wt-space-6); font-variant-numeric: tabular-nums; }
+  .run__steps li:last-child { padding-bottom: 0; }
+  .run__steps li:not(:last-child)::before { content: ''; position: absolute; left: calc(3.25rem + var(--wt-space-3) - var(--_w) / 2); top: var(--wt-space-3); bottom: calc(-1 * var(--wt-space-3)); width: var(--_w); background: var(--_line); transition: background-color var(--wt-duration-slow) var(--wt-easing-out); }
+  .run__time { grid-row: span 2; color: var(--wt-text-secondary); }
+  .run__title { font-weight: var(--wt-font-weight-medium); }
+  .run__detail { grid-column: 2; font-size: var(--wt-type-body-sm-size); color: var(--wt-text-secondary); }
+  .run__state { grid-column: 3; grid-row: 1; font-size: var(--wt-type-body-sm-size); color: var(--wt-text-muted); }
+  .run__state[data-tone='wait'] { color: var(--wt-text-accent); font-weight: var(--wt-font-weight-medium); }
+  .run__state[data-tone='run'] { color: var(--wt-status-running-fg); }
+  .run__state[data-tone='fail'] { color: var(--wt-status-danger-fg); }
+  [data-stage='waiting'] .run__steps li:nth-child(4), [data-stage='rejected'] .run__steps li:nth-child(4) { --_line: var(--wt-signal-solid); --_w: var(--wt-space-2); }
+  [data-stage='waiting'] .run__steps li:last-child > *, [data-stage='rejected'] .run__steps li:last-child > * { color: var(--wt-text-muted); }
+
+  .run__approval { display: grid; gap: var(--wt-space-4); align-content: start; min-width: 0; padding: var(--wt-space-5) var(--wt-space-4); border-top: 1px solid var(--wt-border-ink); background: var(--wt-bg-inset); }
+  [data-stage='waiting'] .run__approval { background: var(--wt-signal-tint); }
+  .run__head { display: grid; justify-items: start; gap: var(--wt-space-2); }
+  .run__approval h3 { font-size: var(--wt-type-h3-size); line-height: 1.15; }
+  .run__why, .run__summary, .run__hint { color: var(--wt-text-secondary); }
+  .run__hint { font-size: var(--wt-type-body-sm-size); }
+  .run__approval dl { display: grid; border-top: 1px solid var(--wt-border-default); }
+  .run__approval dt { padding-top: var(--wt-space-2); font-size: var(--wt-type-caption-size); color: var(--wt-text-secondary); }
+  .run__approval dd { margin: 0; padding-bottom: var(--wt-space-2); border-bottom: 1px solid var(--wt-border-default); }
+  .run__actions { display: flex; flex-wrap: wrap; gap: var(--wt-space-2); }
+  .run__note { display: grid; gap: var(--wt-space-2); }
+  .run__approval > .wt-button { justify-self: start; }
+
+  /* One stage is shown at a time. */
+  [data-stage='waiting'] [data-when]:not([data-when~='waiting']),
+  [data-stage='posting'] [data-when]:not([data-when~='posting']),
+  [data-stage='posted'] [data-when]:not([data-when~='posted']),
+  [data-stage='rejected'] [data-when]:not([data-when~='rejected']) { display: none; }
+
+  @media (min-width: 48rem) {
+    .run__body { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .run__steps, .run__approval { padding: var(--wt-space-8) var(--wt-space-6); }
+    .run__approval { border-top: 0; border-left: 1px solid var(--wt-border-ink); min-height: 27rem; }
+    .run__steps { grid-template-rows: repeat(4, 1fr) auto; }
+  }
+}
