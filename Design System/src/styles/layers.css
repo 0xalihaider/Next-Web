@@ -1,2 +1,0 @@
-/* Imported first so bundlers that inline @import still register the order before any layer is used. */
-@layer reset, tokens, base, components, utilities;

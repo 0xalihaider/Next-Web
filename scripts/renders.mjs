@@ -1,4 +1,4 @@
-// The home page's five scenes: modelled, lit and rendered on this computer, then developed and compressed.
+// Render the home opening visuals without a supplied `src`: model, light, render, develop and compress them locally.
 //   BPY_PYTHON=/path/to/python npm run renders                 all of them (allow several minutes each)
 //   BPY_PYTHON=/path/to/python npm run renders -- hero agents  only those
 // BPY_PYTHON is a Python with Blender's module, NumPy and Pillow (`pip install bpy numpy pillow`). Nothing is sent anywhere.
@@ -10,12 +10,19 @@ import { join } from 'node:path';
 import sharp from 'sharp';
 import { ROOT } from './brand.mjs';
 
-const python = process.env.BPY_PYTHON;
-if (!python) throw new Error('Set BPY_PYTHON to a Python that has bpy, numpy and pillow.');
 const { SCALE = '1', SAMPLES = '160', KEEP } = process.env;
 const OUT = process.env.OUT ?? join(ROOT, 'public/images/renders');
 const scenes = JSON.parse(readFileSync(join(ROOT, 'src/content/renders.json'), 'utf8'));
-const names = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(scenes);
+const requestedNames = process.argv.length > 2 ? process.argv.slice(2) : Object.keys(scenes);
+const names = requestedNames.filter((name) => !scenes[name].src);
+
+if (!names.length) {
+  console.log('All requested scenes use supplied images; nothing to render.');
+  process.exit(0);
+}
+
+const python = process.env.BPY_PYTHON;
+if (!python) throw new Error('Set BPY_PYTHON to a Python that has bpy, numpy and pillow.');
 
 mkdirSync(OUT, { recursive: true });
 const work = KEEP ?? mkdtempSync(join(tmpdir(), 'woetech-renders-'));

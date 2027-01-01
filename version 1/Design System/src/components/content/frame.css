@@ -1,7 +1,0 @@
-@layer components {
-
-  .wt-frame { position: relative; border-radius: var(--wt-radius-md); overflow: hidden; background: var(--wt-bg-inset); border: 1px solid var(--wt-border-ink); }
-  .wt-frame > img, .wt-frame > video, .wt-frame > iframe { width: 100%; height: 100%; object-fit: cover; display: block; border: 0; }
-  /* A title line, not a drawing of a browser. */
-  .wt-frame__chrome { display: flex; align-items: center; min-height: 44px; padding: var(--wt-space-2) var(--wt-space-4); border-bottom: 1px solid var(--wt-border-ink); background: var(--wt-surface-default); font-size: var(--wt-type-label-sm-size); color: var(--wt-text-secondary); }
-}

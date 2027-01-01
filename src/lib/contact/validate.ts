@@ -13,8 +13,18 @@ export interface Enquiry {
 
 export type EnquiryErrors = Partial<Record<keyof Enquiry, string>>;
 
-const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const EMAIL_LOCAL = /^[A-Z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[A-Z0-9!#$%&'*+/=?^_`{|}~-]+)*$/i;
+const EMAIL_DOMAIN = /^(?:[A-Z0-9](?:[A-Z0-9-]{0,61}[A-Z0-9])?\.)+[A-Z0-9](?:[A-Z0-9-]{0,61}[A-Z0-9])?$/i;
 const oneLine = (value: unknown) => (typeof value === 'string' ? value.replace(/\s+/g, ' ').trim() : '');
+
+function isEmail(value: string): boolean {
+  const at = value.lastIndexOf('@');
+  if (at <= 0 || at === value.length - 1) return false;
+
+  const local = value.slice(0, at);
+  const domain = value.slice(at + 1);
+  return local.length <= 64 && domain.length <= 253 && EMAIL_LOCAL.test(local) && EMAIL_DOMAIN.test(domain);
+}
 
 export function validateEnquiry(input: Partial<Record<keyof Enquiry, unknown>>): { data: Enquiry; errors: EnquiryErrors } {
   const data: Enquiry = {
@@ -30,7 +40,7 @@ export function validateEnquiry(input: Partial<Record<keyof Enquiry, unknown>>):
   else if (data.name.length > LIMITS.name) errors.name = `Keep your name under ${LIMITS.name} characters.`;
 
   if (!data.email) errors.email = 'Enter your email address.';
-  else if (data.email.length > LIMITS.email || !EMAIL.test(data.email)) errors.email = 'Enter an email address like name@company.com.';
+  else if (data.email.length > LIMITS.email || !isEmail(data.email)) errors.email = 'Enter an email address like name@company.com.';
 
   if (data.company.length > LIMITS.company) errors.company = `Keep the company name under ${LIMITS.company} characters.`;
 

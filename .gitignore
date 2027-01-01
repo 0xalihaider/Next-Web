@@ -15,3 +15,19 @@ artifacts/design-research/linear/
 
 # full-size photographs, fetched again by npm run photos
 .photo-originals/
+
+# AI, Skills & Internal Planning Files (VPS par nahi jayengi)
+.claude/
+.impeccable/
+AGENTS.md
+CLAUDE.md
+skills-lock.json
+MEDIA_ASSET_PLAN.md
+MOTION_ASSET_MAP.md
+MOTION_GUIDELINES.md
+artifacts/
+Design System/
+docs/
+reports/
+tests/
+vitest.config.ts

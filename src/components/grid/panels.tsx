@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from 'react';
-import { Link, Mark, Move, Solid, path, project } from './iso';
+import { Ground, Link, Mark, Move, Shadow, Solid, path, project } from './iso';
 
 /**
  * The artwork of the technical grid: one object a panel, all in the same material, angle and light. Pink marks what matters.
@@ -9,6 +9,7 @@ import { Link, Mark, Move, Solid, path, project } from './iso';
 function Scene({ x = 320, y = 200, scale = 1, children }: { x?: number; y?: number; scale?: number; children: ReactNode }) {
   return (
     <svg className="tg-art" viewBox="0 0 640 400" aria-hidden="true" style={{ '--_scale': scale } as CSSProperties}>
+      <Ground x={x} y={y} step={40 * scale} />
       <g transform={`translate(${x} ${y}) scale(${scale})`}>{children}</g>
     </svg>
   );
@@ -42,6 +43,8 @@ export function Connected() {
       <Link d={path([0, FAR - 42], [0, 72])} />
       <Link d={path([72, 0], [FAR - 42, 0])} at={2.1} />
       <Link d={path([0, -72], [0, -FAR + 42])} at={2.1} />
+      <Shadow w={144} d={144} r={32} />
+      {systems.map(({ x, y, name }) => <Shadow key={name} x={x} y={y} w={84} d={84} r={18} />)}
       <Solid w={144} d={144} h={6} r={32} tone="base" />
       <Solid z={6} w={112} d={112} h={34} r={24} />
       <Move z={10} at={1.5}><Solid z={40} w={62} d={62} h={18} r={14} tone="lit" /></Move>
@@ -65,6 +68,9 @@ export function Connected() {
 export function Layers() {
   return (
     <Scene x={260} y={282}>
+      <Shadow w={176} d={176} r={30} />
+      {/* The layers were lifted straight up: these show where they belong. */}
+      {[-137, 0, 137].map((x) => <path key={x} className="iso-guide" d={`M${x} ${x ? 0 : 78}v-174`} />)}
       {['Records', 'Data', 'Rules', 'Screens'].map((name, i) => {
         const at = (3 - i) * 1.1;
         const [x, y] = project(78, -78, i * 58 + 6);
@@ -72,7 +78,8 @@ export function Layers() {
           <g key={name}>
             <Solid z={i * 58} w={176} d={176} h={12} r={30} />
             <Move as="light" at={at}><Solid z={i * 58} w={176} d={176} h={12} r={30} tone="warm" /></Move>
-            <path className="iso-line" d={`M${x + 14} ${y}h26`} />
+            <path className="iso-line" d={`M${x + 2} ${y}h38`} />
+            <path className="iso-port" d={`M${x + 2} ${y}h0`} />
             <Label x={x + 52} y={y + 6} align="start" as="light" at={at}>{name}</Label>
           </g>
         );
@@ -90,6 +97,7 @@ export function Documents() {
   return (
     <Scene y={214}>
       <g transform="translate(-104 -6)">
+        <Shadow w={152} d={192} r={16} />
         <Solid w={152} d={192} h={8} r={16} />
         <Marks x={0} y={0} z={8} bars={rows.map((_, i) => row(i))} />
         {[0, 2, 4].map((i, n) => <Move key={i} as="stay" at={0.45 + n * 0.5}><Marks x={0} y={0} z={8} bars={[row(i)]} lit /></Move>)}
@@ -98,6 +106,7 @@ export function Documents() {
       {['Supplier', 'Amount', 'Date'].map((name, n) => (
         <g key={name}>
           <g transform={`translate(112 ${n * 92 - 92})`}>
+            <Shadow w={88} d={44} />
             <Solid w={88} d={44} h={14} r={12} />
             <Mark z={14} w={52} d={11} />
             <Move as="stay" at={0.85 + n * 0.5}><Mark z={14} w={52} d={11} tone="lit" /></Move>
@@ -113,11 +122,12 @@ export function Documents() {
 export function Screens() {
   const devices: Array<{ name: string; at: number; label: [x: number, y: number]; frame: Bar; parts: Bar[]; key: [x: number, y: number] }> = [
     { name: 'Desktop', at: 0.2, label: [84, -78], frame: [0, 0, 240, 152], parts: [[0, -57, 210, 11], [-70, 13, 70, 98], [37, -9, 122, 54]], key: [4, 45] },
-    { name: 'Tablet', at: 1.3, label: [-208, 122], frame: [-58, 162, 118, 140], parts: [[0, -53, 90, 10], [0, -16, 90, 42], [0, 22, 90, 16]], key: [-20, 50] },
+    { name: 'Tablet', at: 1.3, label: [-214, 134], frame: [-58, 162, 118, 140], parts: [[0, -53, 90, 10], [0, -16, 90, 42], [0, 22, 90, 16]], key: [-20, 50] },
     { name: 'Phone', at: 2.4, label: [44, 148], frame: [66, 151, 74, 118], parts: [[0, -44, 50, 9], [0, -14, 50, 34], [0, 15, 50, 12]], key: [0, 40] },
   ];
   return (
     <Scene x={393} y={184} scale={1.08}>
+      {devices.map(({ name, frame: [x, y, w, d] }) => <Shadow key={name} x={x} y={y} w={w} d={d} r={15} />)}
       {devices.map(({ name, at, label: [lx, ly], frame: [x, y, w, d], parts, key: [kx, ky] }) => (
         <g key={name}>
           <Move z={14} at={at}>
@@ -137,6 +147,7 @@ export function Parts() {
   const spots = [-76, 0, 76].flatMap((x) => [-76, 0, 76].map((y): [number, number] => [x, y])).sort((a, b) => a[0] + a[1] - b[0] - b[1]);
   return (
     <Scene y={224} scale={1.28}>
+      <Shadow w={258} d={258} r={42} />
       <Solid w={258} d={258} h={12} r={42} tone="base" />
       {spots.map(([x, y]) => (x === 76 && y === 76 ? <Mark key="gap" x={x} y={y} z={12} w={60} d={60} r={16} tone="lit-line" /> : <Solid key={`${x} ${y}`} x={x} y={y} z={12} w={60} d={60} h={20} r={16} />))}
       <Move z={-62} at={0.4}><Solid x={76} y={76} z={74} w={60} d={60} h={20} r={16} tone="lit" /></Move>
@@ -150,6 +161,8 @@ export function Supervised() {
   const shift = (name: string, x: number) => { const [dx, dy] = project(x, 0); return { [`--_${name}x`]: `${dx}px`, [`--_${name}y`]: `${dy}px` }; };
   return (
     <Scene x={312} y={200} scale={1.12}>
+      <Shadow w={452} d={84} r={42} />
+      <Shadow x={36} y={118} w={104} d={104} r={52} />
       <Solid w={452} d={84} h={12} r={42} tone="base" />
       <Mark z={12} w={420} d={52} r={26} tone="line" />
       {[-168, -104].map((x) => <Solid key={x} x={x} {...work} />)}

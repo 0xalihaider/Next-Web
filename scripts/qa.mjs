@@ -9,6 +9,7 @@ import { chromium } from 'playwright-core';
 
 const require = createRequire(import.meta.url);
 const axeSource = readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+const nextCli = require.resolve('next/dist/bin/next');
 
 const OUT = 'reports/qa';
 // The two halves do not depend on each other: `QA_PART=sweep` and `QA_PART=use` can run at the same time. Without it, both run.
@@ -42,10 +43,10 @@ const mock = createServer((req, res) => {
 }).listen(PORT + 2);
 
 const clean = { ...process.env, RESEND_API_KEY: '', CONTACT_TO_EMAIL: '', CONTACT_FROM_EMAIL: '', RESEND_API_URL: '' };
-const serve = (port, env) => spawn('node_modules/.bin/next', ['start', '-p', String(port)], { env, stdio: 'ignore' });
+const serve = (port, env) => spawn(process.execPath, [nextCli, 'start', '-p', String(port)], { env, stdio: 'ignore' });
 const servers = [
   serve(PORT, clean),
-  serve(PORT + 1, { ...clean, RESEND_API_KEY: 're_test', CONTACT_TO_EMAIL: 'team@example.com', CONTACT_FROM_EMAIL: 'site@example.com', RESEND_API_URL: `http://127.0.0.1:${PORT + 2}/emails` }),
+  serve(PORT + 1, { ...clean, RESEND_API_KEY: 're_test', CONTACT_TO_EMAIL: 'info@woetech.com', CONTACT_FROM_EMAIL: 'site@example.com', RESEND_API_URL: `http://127.0.0.1:${PORT + 2}/emails` }),
 ];
 
 async function ready(url) {
@@ -315,6 +316,7 @@ try {
   {
     const { context, page, errors } = await open(390);
     await page.goto(PLAIN + '/contact', { waitUntil: 'networkidle' });
+    check('contact inbox is available by email', await page.getByRole('link', { name: 'info@woetech.com' }).getAttribute('href') === 'mailto:info@woetech.com');
     await send(page);
     await page.getByText('Enter your name.').waitFor();
     check('empty submit shows field errors', (await page.locator('[aria-invalid="true"]').count()) === 3);
@@ -343,7 +345,7 @@ try {
     received.length = 0;
     await send(page);
     await alert(page, 'Message sent').waitFor();
-    check('success only after the provider accepts', received.length === 1 && received[0].reply_to === 'ada@example.com' && received[0].text.includes('AI automation'));
+    check('success only after the provider accepts', received.length === 1 && received[0].to[0] === 'info@woetech.com' && received[0].reply_to === 'ada@example.com' && received[0].text.includes('AI automation'));
     await page.screenshot({ path: `${OUT}/shots/contact-sent.png` });
     await context.close();
   }

@@ -27,7 +27,7 @@ Do not run `npm install` inside `Design System/` in this folder: a second copy o
 
 ## Environment variables
 
-See `.env.example`. `NEXT_PUBLIC_SITE_URL` sets canonical URLs and the sitemap. `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL` enable the contact form; until all three are set the form tells visitors it cannot send.
+See `.env.example`. `NEXT_PUBLIC_SITE_URL` sets canonical URLs and the sitemap. The contact form sends enquiries to `info@woetech.com` through Resend; set `RESEND_API_KEY` and a sender address on a verified domain in `CONTACT_FROM_EMAIL`. Until all three contact settings are configured, the form tells visitors it cannot send.
 
 ## Production build and deployment
 

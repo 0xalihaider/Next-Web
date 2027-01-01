@@ -1,8 +1,9 @@
 {
   "hero": {
-    "width": 2880,
-    "height": 1160,
-    "alt": "",
+    "src": "/images/renders/woetech-hero-stock.jpg",
+    "width": 2400,
+    "height": 1345,
+    "alt": "Hands typing code on a laptop, with a second screen out of focus",
     "focus": "50% 50%"
   }
 }

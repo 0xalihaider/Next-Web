@@ -1,8 +1,0 @@
-@import './sheets.css';
-
-@layer components {
-  .wt-icon { flex: none; background: currentColor; mask-repeat: no-repeat; }
-  /* High contrast replaces backgrounds, and printing drops them. An icon is ink, so it keeps its own. */
-  @media (forced-colors: active) { .wt-icon { forced-color-adjust: none; background: CanvasText; } }
-  @media print { .wt-icon { print-color-adjust: exact; } }
-}

@@ -66,6 +66,12 @@
   .iso-mark[data-tone='line'] { fill: none; stroke: var(--wt-color-neutral-700); vector-effect: non-scaling-stroke; }
   .iso-mark[data-tone='lit-line'] { fill: none; stroke: var(--wt-color-signal-300); vector-effect: non-scaling-stroke; }
   .iso-line { fill: none; stroke-width: 2; stroke: var(--wt-color-neutral-600); vector-effect: non-scaling-stroke; }
+  .iso-port { fill: none; stroke-width: 6; stroke-linecap: round; stroke: var(--wt-color-neutral-500); vector-effect: non-scaling-stroke; }
+  .iso-guide { fill: none; stroke-width: 1; stroke-dasharray: 3 5; stroke: var(--wt-color-neutral-600); vector-effect: non-scaling-stroke; }
+  .iso-ground path { fill: none; stroke-width: 2.5; stroke-linecap: round; stroke: var(--wt-color-neutral-600); vector-effect: non-scaling-stroke; }
+  .iso-ground :nth-child(2) { opacity: .6; }
+  .iso-ground :nth-child(3) { opacity: .3; }
+  .iso-shadow path { fill: var(--wt-color-neutral-975); opacity: .7; }
   .tg-draw { fill: none; stroke: var(--wt-color-signal-300); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 100 200; stroke-dashoffset: 100; opacity: 0; }
   .tg-light, .tg-stay { opacity: 0; }
 

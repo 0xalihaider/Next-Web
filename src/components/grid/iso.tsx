@@ -51,6 +51,25 @@ export function Solid({ x = 0, y = 0, z = 0, w, d, h, r = 12, tone = 'body' }: S
   );
 }
 
+/** The surface the objects stand on: an isometric dot lattice about x and y, thinning out towards the edges of the drawing. */
+export function Ground({ x, y, step }: { x: number; y: number; step: number }) {
+  const rings = ['', '', ''];
+  for (let i = -12; i <= 12; i++) {
+    for (let j = -12; j <= 12; j++) {
+      const [px, py] = project(i * step, j * step);
+      const [sx, sy] = [round(x + px), round(y + py)];
+      const far = Math.hypot((sx - 320) / 300, (sy - 200) / 196);
+      if (far < 1) rings[far < 0.56 ? 0 : far < 0.8 ? 1 : 2] += `M${sx} ${sy}h0`;
+    }
+  }
+  return <g className="iso-ground">{rings.map((d, i) => <path key={i} d={d} />)}</g>;
+}
+
+/** Where an object meets the ground: its own outline, cast away from the light. */
+export function Shadow({ x = 0, y = 0, w, d, r = 12 }: Shape) {
+  return <g className="iso-shadow">{[16, 8].map((off) => <path key={off} d={face(outline(x + off, y + off / 4, 0, w, d, r))} />)}</g>;
+}
+
 /** Something that moves: by how much, in space, and when, in seconds into the panel's turn. */
 export function Move({ x = 0, y = 0, z = 0, at, as = 'lift', children }: { x?: number; y?: number; z?: number; at: number; as?: 'lift' | 'light' | 'stay' | 'gate'; children: ReactNode }) {
   const [dx, dy] = project(x, y, z);
@@ -75,6 +94,7 @@ export function Link({ d, at }: { d: string; at?: number }) {
   return (
     <>
       <path className="iso-line" d={d} />
+      <path className="iso-port" d={d.slice(1).split('L').map((point) => `M${point}h0`).join('')} />
       {at !== undefined && <path className="tg-draw" d={d} pathLength={100} style={{ '--_at': `${at}s` } as CSSProperties} />}
     </>
   );

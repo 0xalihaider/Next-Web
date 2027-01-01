@@ -16,7 +16,7 @@ export default function ContactPage() {
         <header className="s-contact__intro">
           <Breadcrumbs trail={[{ name: 'Contact', path: '/contact' }]} />
           <h1 className="wt-type-display-xl">Tell us what is slowing you down</h1>
-          <p className="wt-type-body-lg">Describe the process or product in your own words. A few honest sentences are more useful than a specification.</p>
+          <p className="wt-type-body-lg">Describe the process or product in your own words. A few honest sentences are more useful than a specification. You can also email us at <a href="mailto:info@woetech.com">info@woetech.com</a>.</p>
         </header>
         <div className="s-contact__form">
           <ContactForm services={services.map(({ slug, name }) => ({ slug, name }))} />

@@ -11,8 +11,8 @@ import renders from './renders.json';
  * To publish an asset: put the file (for a video also its poster and captions) in `public` at the paths
  * below, correct `width`, `height` and `alt` if the real thing differs, and set `ready: true`.
  * Until then nothing requests the file: service pages leave it out, products shows a photograph (`until`).
- * `renders` are WOETECH's own scenes, modelled and lit in scripts/renders (`npm run renders`): the home page only.
- * What to shoot or capture for each one is in MEDIA_ASSET_PLAN.md.
+ * `renders` lists the home opening visuals. An entry with `src` uses that supplied asset; otherwise `npm run renders`
+ * creates it. The intended image for each entry is in MEDIA_ASSET_PLAN.md.
  */
 interface Base {
   ready: boolean;
@@ -65,6 +65,6 @@ export type MediaName = keyof typeof media | PhotoName | RenderName;
 export function slotFor(name: MediaName): MediaSlot {
   if (name in media) return media[name as keyof typeof media];
   const drawn = name in renders;
-  const { alt, width, height, focus }: { alt: string; width: number; height: number; focus?: string } = drawn ? renders[name as RenderName] : photos[name as PhotoName];
-  return { kind: 'photo', ready: true, src: `/images/${drawn ? 'renders' : 'photos'}/woetech-${name}.webp`, title: alt, alt, width, height, focus };
+  const { alt, width, height, focus, src }: { alt: string; width: number; height: number; focus?: string; src?: string } = drawn ? renders[name as RenderName] : photos[name as PhotoName];
+  return { kind: 'photo', ready: true, src: src ?? `/images/${drawn ? 'renders' : 'photos'}/woetech-${name}.webp`, title: alt, alt, width, height, focus };
 }
